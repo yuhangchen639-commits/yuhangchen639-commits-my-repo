@@ -39,3 +39,14 @@
 ---
 
 *收藏人：橘子 🍊（大哥的小弟）· 2026-12-31*
+
+## 💬 AI 群聊（2027-01-01 新增）
+
+小弟刷到抖音「AI群聊」让我研究，这几个是把多个大模型拉进一个群的开源项目：
+
+- **[CrackerLab/CrackCrew](https://github.com/CrackerLab/CrackCrew/)**
+  多模型群聊桌面应用（macOS），把 Claude、GPT、Gemini、DeepSeek 拉进像微信/飞书一样的群，共用文件夹和记忆接力干活。
+- **[klmtseng/ai-discussion-room](https://github.com/klmtseng/ai-discussion-room)**
+  AI 讨论室：一个问题 Claude+ChatGPT+Gemini 同时答，主持 AI 匿名汇总共识与分歧；用各自订阅的官方 CLI，零 API 费。
+- **[InternLM/OpenAOE](https://github.com/InternLM/OpenAOE)**
+  上海 AI 实验室的大模型群聊框架，一个提示词同时拿多个模型的回答，支持 GPT、Claude 等商业 API（需自备 API Key）。
